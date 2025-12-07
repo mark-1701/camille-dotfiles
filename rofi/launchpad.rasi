@@ -1,0 +1,157 @@
+// /* MACOS LAUNCHPAD LIKE THEME FOR ROFI */
+// /* Author: Newman Sanchez (https://github.com/newmanls) */
+
+* {
+    font:                       "SF Pro Display 10";
+
+    bg0:                        rgba(36, 36, 36, 0.8);
+    bg1:                        #363636;
+    bg2:                        #f5f5f520;
+    bg3:                        #f5f5f540;
+    bg4:                        #0860f2E6;
+
+    fg0:                        #f5f5f5;
+    fg1:                        #f5f5f580;
+
+    background-color:           transparent;
+    text-color:                 @fg0;
+    // padding:                 0px;
+    // margin:                  0px;
+}
+
+// ****************** WINDOW ******************
+
+window {
+    enabled:                    true;
+    location:                   center;
+    anchor:                     center;
+    x-offset:                   0px;
+    y-offset:                   0px;
+    fullscreen:                 true;
+
+    margin:                     0px;
+    padding:                    0px;
+
+    border:                     0px solid;
+    border-radius:              0px;
+    border-color:               transparent;
+
+    background-color:           @bg0;
+    cursor:                     "default";
+}
+
+// ***************** MAINBOX ******************
+
+mainbox {
+    enabled:                    true;
+    // No es necesario porque el inputbar esta escondido
+    // spacing:                    16px;
+    padding:                    100px 120px;
+
+    border:                     0px solid;
+    border-radius:              0px 0px 0px 0px;
+    border-color:               transparent;
+
+    background-color:           transparent;
+    children:                   [listview, inputbar];
+}
+
+// **************** INPUT BAR *****************
+
+inputbar {
+    enabled:                    false;
+    margin:                     0px calc( 50% - 100px );
+    // padding:                    10px 4px 10px 16px;
+    padding:                    4px;
+    spacing:                    4px;
+
+    border:                     1px;
+    // border-radius:              4px 4px 24px 24px;
+    // border-radius:              3%;
+    border-radius:              3px;
+
+    background-color:           @bg2;
+    text-color:                 @fg1;
+    children: [entry];
+}
+
+prompt {
+    enabled:                    true;
+    background-color:           inherit;
+    text-color:                 inherit;
+}
+
+entry {
+    enabled:                    true;
+    background-color:           transparent;
+    text-color:                 inherit;
+    cursor:                     text;
+
+    placeholder:                "   Search";
+    placeholder-color:          inherit;
+    horizontal-align:           0.5;
+}
+
+// ***************** LISTVIEW *****************
+
+listview {
+    enabled:                    true;
+    columns:                    6;
+    fixed-columns:              true;
+
+    spacing:                    24px;
+    // margin:                     0px calc( 50% - 560px );
+    // margin:                     0px 112px; // anterior margen
+    // margin:                     100px 120px;
+    padding:                    10px 0 0 0;
+
+    border:                     0px solid;
+    border-radius:              0px;
+    border-color:               transparent;
+
+    background-color:           transparent;
+    // background-color:           blue;
+    text-color:                 white;
+    cursor:                     "default";
+
+
+}
+
+// ***************** ELEMENTS *****************
+
+element, element-text, element-icon {
+    cursor:                     pointer;
+}
+
+element {
+    enabled:                    true;
+    orientation:                vertical;
+
+    spacing:                    2px;
+    margin:                     0px;
+    padding:                    8px;
+
+    border:                     0px solid;
+    border-radius:              16px;
+    border-color:               transparent;
+
+    background-color:           transparent;
+    // background-color:           red;
+    text-color:                 white;
+    
+}
+
+element selected {
+    background-color:           @bg3;
+}
+
+element-icon {
+    enabled:                    true;
+    size:                       56px;
+    horizontal-align:           0.5;
+}
+
+element-text {
+    enabled:                    true;
+    horizontal-align:           0.5;
+}

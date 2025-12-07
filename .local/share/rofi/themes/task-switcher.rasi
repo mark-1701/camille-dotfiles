@@ -1,0 +1,125 @@
+@import "~/.cache/wal/colors-rofi.rasi"
+
+* {
+    font:                       "SF Pro Display 10";
+
+    // bg0:                        rgba(36, 36, 36, 0.8);
+    // bg1:                        #363636;
+    // bg2:                        #f5f5f520;
+    // bg3:                        #f5f5f540;
+    // bg4:                        #0860f2E6;
+
+    // fg0:                        #f5f5f5;
+    // fg1:                        #f5f5f580;
+
+    background-color:           transparent;
+    // text-color:                 red;
+    // padding:                 0px;
+    // margin:                  0px;
+}
+
+// ****************** WINDOW ******************
+
+window {
+    enabled:                    true;
+    location:                   center;
+    anchor:                     center;
+
+    border:                     1px solid;
+    border-radius:              4px;
+    border-radius:              4px;
+    border-color:               @foreground;
+    
+    background-color:           @background-transparent-8;
+    cursor:                     "default";
+}
+
+// ***************** MAINBOX ******************
+
+mainbox {
+    enabled:                    true;
+    background-color:           transparent;
+    children:                   [listview, inputbar];
+}
+
+// **************** INPUT BAR *****************
+
+inputbar {
+    enabled:                    false;
+    margin:                     0px calc( 50% - 100px );
+    padding:                    4px;
+    spacing:                    4px;
+
+    border:                     1px;
+    border-radius:              3px;
+
+    // background-color:           @bg2;
+    children: [entry];
+}
+
+prompt {
+    enabled:                    true;
+    // background-color:           inherit;
+    // text-color:                 inherit;
+}
+
+entry {
+    enabled:                    true;
+    background-color:           transparent;
+    // text-color:                 inherit;
+    cursor:                     text;
+    placeholder:                "   Search";
+    placeholder-color:          inherit;
+    horizontal-align:           0.5;
+}
+
+// ***************** LISTVIEW *****************
+
+listview {
+    enabled:                    true;
+    columns:                    5;
+    lines:                      1;
+    layout:                     vertical;
+    fixed-columns:              true;
+
+    spacing:                    24px;
+    padding:                    30px;
+
+    background-color:           transparent;
+    cursor:                     "default";
+}
+
+// ***************** ELEMENTS *****************
+
+element, element-text, element-icon {
+    cursor:                     pointer;
+}
+
+element {
+    enabled:                    true;
+    orientation:                vertical;
+
+    spacing:                    2px;
+    margin:                     0px;
+    padding:                    8px;
+
+    border-radius:              16px;
+
+    background-color:           transparent;
+}
+
+element selected {
+    background-color:           @foreground-transparent-3;
+}
+
+element-icon {
+    enabled:                    true;
+    size:                       56px;
+    horizontal-align:           0.5;
+}
+
+element-text {
+    enabled:                    true;
+    horizontal-align:           0.5;
+    text-color:                 @foreground;
+}
